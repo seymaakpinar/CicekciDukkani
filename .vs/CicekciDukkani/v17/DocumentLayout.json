@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formurun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formurun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|c:\\users\\lenovo\\source\\repos\\cicekcidukkani\\cicekcidukkani\\ui\\formmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formodemeler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formodemeler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formodemeler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formodemeler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formsiparisdetayi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formsiparisdetayi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formsiparisdetayi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formsiparisdetayi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\ui\\formurun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\ui\\formurun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\cicekcidukkani\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C13C3BCE-C8D1-419D-BC8A-483CCB541B11}|CicekciDukkani\\CicekciDukkani.csproj|solutionrelative:cicekcidukkani\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormOdemeler.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormOdemeler.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormOdemeler.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormOdemeler.cs [Design]",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormOdemeler.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T17:13:11.01Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSiparis.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparis.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormSiparis.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparis.cs [Design]",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormSiparis.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T16:23:00.287Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormMusteri.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormMusteri.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormMusteri.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormMusteri.cs [Design]",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormMusteri.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T15:21:17.816Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormUrun.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormUrun.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormUrun.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormUrun.cs",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormUrun.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswDAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T15:58:24.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormSiparis.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparis.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormSiparis.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparis.cs",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormSiparis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T17:53:57.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMusteri.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormMusteri.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormMusteri.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormMusteri.cs",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormMusteri.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T15:35:02.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormOdemeler.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormOdemeler.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormOdemeler.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormOdemeler.cs",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormOdemeler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswBkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T17:43:44.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormSiparisDetayi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparisDetayi.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormSiparisDetayi.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparisDetayi.cs [Design]",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormSiparisDetayi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T17:08:51.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormSiparisDetayi.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparisDetayi.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormSiparisDetayi.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormSiparisDetayi.cs",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormSiparisDetayi.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvyoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T17:54:18.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormUrun.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormUrun.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\UI\\FormUrun.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\UI\\FormUrun.cs [Design]",
+              "RelativeToolTip": "CicekciDukkani\\UI\\FormUrun.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T15:51:04.619Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\Entity.cs",
+              "RelativeDocumentMoniker": "CicekciDukkani\\Entity.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\CicekciDukkani\\CicekciDukkani\\Entity.cs",
+              "RelativeToolTip": "CicekciDukkani\\Entity.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwCIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T18:18:47.035Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

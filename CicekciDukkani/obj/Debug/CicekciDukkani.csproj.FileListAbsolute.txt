@@ -1,0 +1,11 @@
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\bin\Debug\CicekciDukkani.exe.config
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\bin\Debug\CicekciDukkani.exe
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\bin\Debug\CicekciDukkani.pdb
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.csproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.Properties.Resources.resources
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.UI.FormMusteri.resources
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.UI.FormUrun.resources
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.csproj.GenerateResource.cache
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.exe
+C:\Users\LENOVO\source\repos\CicekciDukkani\CicekciDukkani\obj\Debug\CicekciDukkani.pdb
